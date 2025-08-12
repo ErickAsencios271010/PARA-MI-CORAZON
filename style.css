@@ -5,7 +5,7 @@
    width:800px;
    margin:5em auto;
    position: fixed;
-  top: -15px;
+   top: -15px;
    left: 25%;
    display:flex;
    visibility:hidden;
@@ -19,16 +19,14 @@
 #card p {
    font-size: 1.5em;
    text-align: justify;
-   padding-left: 30px; /* Espacio en blanco a la izquierda */
-   padding-right: 30px; /* Espacio en blanco a la derecha */
+   padding-left: 30px;
+   padding-right: 30px;
 }
-
 
 .side {
    background:#eee;
    height:550px;
    width:400px;
-/*    border:1px solid red; */
    padding:10px;
 }
 .side.one {
@@ -49,19 +47,18 @@ body {
    font-family: 'Sacramento', cursive;
    background-color: #f1e3d3;
    overflow: hidden;
- }
- 
- .valentines-day {
+}
+
+.valentines-day {
    position: relative;
    cursor: pointer;
- }
- 
- .envelope {
+}
+
+.envelope {
    position: relative;
    filter: drop-shadow(0 0 25px rgba(0,0,0,.3));
- }
- 
- .envelope:before {
+}
+.envelope:before {
    content:"";
    position: absolute;
    width:254px;
@@ -71,9 +68,8 @@ body {
    border-radius: 0 15px 0 0;
    left:-37px;
    top:-82px;
- }
- 
- .envelope:after {
+}
+.envelope:after {
    content:"";
    position: absolute;
    background-color: #ff9494;
@@ -81,9 +77,9 @@ body {
    height:225px;
    left:-90px;
    top:45px;
- }
- 
- .heart {
+}
+
+.heart {
    position: relative;
    background-color: #e01911;
    display: inline-block;
@@ -94,26 +90,25 @@ body {
    width:180px;
    filter: drop-shadow(0 -10px 25px rgba(0,0,0,.3));
    transition: .5s;
- }
-   
- .heart:before, .heart:after {
+}
+.heart:before, .heart:after {
    content:"";
    background-color: #e01911;
    border-radius:50%;
    height: 180px;
    width: 180px;
    position: absolute;
-   }
-   
- .heart:before {
+}
+.heart:before {
    top:-100px;
-   left:0;}
-   
- .heart:after {
+   left:0;
+}
+.heart:after {
    left:100px;
-   top:0;}
- 
- .front {
+   top:0;
+}
+
+.front {
    position: absolute;
    width:0;
    height:0;
@@ -123,9 +118,8 @@ body {
    top:44px;
    left:80px;
    z-index:4;
- }
- 
- .front:before {
+}
+.front:before {
    content:"";
    position: absolute;
    width:0;
@@ -135,9 +129,8 @@ body {
    border-bottom: 113px solid transparent;
    top:-113px;
    left:-170px;
- }
- 
- .front:after {
+}
+.front:after {
    width:0;
    height:0;
    position: absolute;
@@ -147,9 +140,9 @@ body {
    border-left: 180px solid transparent;
    top:-36px;
    left:-170px;
- }
- 
- .text {
+}
+
+.text {
    position: absolute;
    font-family: arial;
    letter-spacing:5px;
@@ -159,12 +152,45 @@ body {
    top:80px;
    left:15px;
    transition: .5s;
- }
- 
- .valentines-day:hover .heart {
+}
+
+.valentines-day:hover .heart {
    transform: translateY(-50px) rotate(-45deg);
- }
- 
- .valentines-day:hover .text {
+}
+.valentines-day:hover .text {
    transform: translateY(-50px);
- }
+}
+
+/* 📱 Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+   body {
+      flex-direction: column;
+      height: auto;
+      overflow-y: auto;
+      padding: 20px;
+   }
+   #card {
+      flex-direction: column;
+      position: relative;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      margin: 2em auto;
+   }
+   .side {
+      width: 100%;
+      height: auto;
+      transform: none !important;
+      background: #fff;
+   }
+   #card h2 {
+      font-size: 2em;
+   }
+   #card p {
+      font-size: 1.2em;
+   }
+   .valentines-day {
+      transform: scale(0.8);
+   }
+}
